@@ -1,0 +1,20 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local data and model caches
+.cache/
+*.npy
+*.pkl
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
